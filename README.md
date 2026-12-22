@@ -1,5 +1,5 @@
 # UCS SmartDocs
 
-Downloads of UCS SmartDocs for Windows. See [Releases](https://github.com/ucs-lv/UCS_SmartDocs/releases).
+Downloads of UCS SmartDocs for Windows.
 
-The releases there now are download tests and contain no program.
+Download the installer, `SmartDocs-Setup-<version>.exe`, from the [latest release](https://github.com/ucs-lv/UCS_SmartDocs/releases/latest) and run it. It needs no administrator rights. SmartDocs then tells you when there is a new version.
